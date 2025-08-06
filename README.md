@@ -27,7 +27,7 @@
 ---
 
 ## 🧱 폴더 구조
-
+```
 src/
 ├── app/
 │   └── layout/
@@ -64,5 +64,5 @@ src/
         ├── Heading.tsx                # HEADING_LEVEL_MAP 기반 텍스트 컴포넌트
         ├── Horizontal.tsx             # flex-row 추상화
         └── Vertical.tsx               # flex-col 추상화
-
+```
 
